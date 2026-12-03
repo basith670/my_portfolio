@@ -1,5 +1,21 @@
 const experience = [
   {
+    id: 0,
+    role: "Founder & Full Stack Developer",
+    company: "Zero Wait Solutions",
+    location: "Bengaluru, Karnataka, India",
+    duration: "Present",
+    type: "Self-employed",
+
+    description: [
+      "Design, build and deploy websites, client portals and e-commerce platforms for businesses, handling scoping, quotation, delivery and post-launch support.",
+      "Built a client and admin operations portal (Django REST Framework, React, PostgreSQL) with role-based access, project and sprint tracking, payment plans and quotes, invoice PDFs, messaging and issue management.",
+      "Delivered client websites and web apps across e-commerce, healthcare, education and creative industries, including payment-gateway integration and cloud deployment.",
+      "Run the company's own website with case studies, SEO setup and Google Search Console, and manage client invoicing and quotations.",
+    ],
+  },
+
+  {
     id: 1,
     role: "Python Full Stack Developer Intern",
     company: "Gen Corpus Data Hub",
@@ -8,10 +24,10 @@ const experience = [
     type: "Internship",
 
     description: [
-      "Developed and maintained full-stack web applications using Python, Django, Django REST Framework, React.js, and PostgreSQL.",
-      "Designed and integrated RESTful APIs, implementing authentication, CRUD operations, and secure backend services.",
-      "Built responsive React.js user interfaces and collaborated with backend development following clean architecture principles.",
-      "Worked with Git, GitHub, API integration, debugging, testing, and Agile development practices to deliver scalable applications.",
+      "Shipped 15 full-stack features end to end using Python, Django, Django REST Framework, React.js and PostgreSQL.",
+      "Developed 24 RESTful API endpoints with authentication, CRUD workflows and secure backend services, and resolved 43 bugs across the codebase.",
+      "Owned responsive React.js UI development across 9 modules.",
+      "Merged 25 pull requests over 12 Agile sprint cycles, working with senior engineers to ship production-ready code on schedule.",
     ],
 
     certificates: [

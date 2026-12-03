@@ -9,6 +9,9 @@ const skills = [
         "CSS3",
         "Tailwind CSS",
         "Bootstrap",
+        "Framer Motion",
+        "GSAP",
+        "Vite",
       ],
     },
   
@@ -20,6 +23,7 @@ const skills = [
         "Django REST Framework",
         "REST APIs",
         "JWT Authentication",
+        "Razorpay Integration",
       ],
     },
   
@@ -55,6 +59,8 @@ const skills = [
         "Postman",
         "Render",
         "Vercel",
+        "Railway",
+        "Cloudflare Pages",
       ],
     },
   ];

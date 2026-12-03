@@ -6,7 +6,7 @@ function Skills() {
       <div className="mx-auto max-w-7xl px-5 py-24 sm:px-8 lg:py-32">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div><p className="font-mono text-xs font-bold uppercase tracking-[.25em] text-blue-400">02 / Toolkit</p><h2 className="mt-4 text-4xl font-black tracking-tight text-white sm:text-5xl">The stack I ship with.</h2></div>
-          <p className="max-w-md text-sm leading-6 text-slate-500">A practical stack spanning Python backends, modern React frontends, relational data, applied ML/computer vision, and production tooling.</p>
+          <p className="max-w-md text-sm leading-6 text-slate-500">A practical stack spanning Python backends, modern React frontends, relational data, payments and deployment, with applied ML/computer vision as a research strength.</p>
         </div>
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
           {skills.map((group, i) => (

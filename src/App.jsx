@@ -35,8 +35,8 @@ function App() {
         <Stats />
         <About />
         <Skills />
-        <Projects />
         <ClientWork />
+        <Projects />
         <Experience />
         <Education />
         <Research />

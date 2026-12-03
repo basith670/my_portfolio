@@ -9,6 +9,7 @@ import {
   MdWorkOutline,
   MdPhone,
 } from "react-icons/md";
+import { SITE, mailto } from "../../constants/site";
 
 function Contact() {
   return (
@@ -35,18 +36,26 @@ function Contact() {
             </h2>
 
             <p className="mt-6 max-w-2xl text-base leading-7 text-slate-400 sm:text-lg">
-              I’m actively exploring Software Engineer, Full Stack Developer
-              and ML/Applied Research opportunities.
+              Hiring for a Software Engineer or Full Stack role? Need a website,
+              client portal or online store for your business? Send me a
+              message and I’ll reply with next steps.
             </p>
 
             {/* CTA */}
-            <a
-              href="mailto:basithkdrbk@gmail.com"
-              className="mt-8 inline-flex items-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-6 py-3 text-sm font-bold text-blue-300 transition-all duration-300 hover:border-blue-400/60 hover:bg-blue-500/20 hover:text-white"
-            >
-              Let’s start a conversation
-              <span>↗</span>
-            </a>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                href={mailto("Project enquiry")}
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-blue-500 px-6 py-3 text-sm font-bold text-white transition-all duration-300 hover:bg-blue-400"
+              >
+                Start a project
+              </a>
+              <a
+                href={mailto("Job opportunity")}
+                className="inline-flex items-center justify-center gap-2 rounded-full border border-blue-400/30 bg-blue-500/10 px-6 py-3 text-sm font-bold text-blue-300 transition-all duration-300 hover:border-blue-400/60 hover:bg-blue-500/20 hover:text-white"
+              >
+                I’m hiring
+              </a>
+            </div>
           </div>
 
           {/* Right - Contact Card */}
@@ -54,7 +63,7 @@ function Contact() {
 
             {/* Email */}
             <a
-              href="mailto:basithkdrbk@gmail.com"
+              href={`mailto:${SITE.email}`}
               className="group flex items-start gap-4 border-b border-white/10 pb-6"
             >
               <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-blue-400/20 bg-blue-500/10 text-xl text-blue-400 transition group-hover:border-blue-400/40 group-hover:bg-blue-500/20">
@@ -67,14 +76,14 @@ function Contact() {
                 </p>
 
                 <p className="mt-1 break-all text-base font-semibold text-white transition group-hover:text-blue-300 sm:text-lg">
-                  basithkdrbk@gmail.com
+                  {SITE.email}
                 </p>
               </div>
             </a>
 
             {/* Phone */}
             <a
-              href="tel:+919048884058"
+              href={SITE.phoneHref}
               className="group flex items-start gap-4 border-b border-white/10 py-6"
             >
               <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-white/10 bg-white/[0.02] text-xl text-slate-400 transition group-hover:border-blue-400/40 group-hover:bg-blue-500/10 group-hover:text-blue-400">
@@ -87,7 +96,7 @@ function Contact() {
                 </p>
 
                 <p className="mt-1 text-base font-semibold text-white transition group-hover:text-blue-300 sm:text-lg">
-                  +91 90488 84058
+                  {SITE.phone}
                 </p>
               </div>
             </a>
@@ -129,7 +138,7 @@ function Contact() {
                 </div>
 
                 <p className="mt-1 text-sm text-slate-500">
-                  Full Stack Development · Machine Learning · Research
+                  Full-time roles · Freelance and client projects
                 </p>
               </div>
             </div>
@@ -145,7 +154,7 @@ function Contact() {
 
                 <a
                   aria-label="GitHub"
-                  href="https://github.com/basith670"
+                  href={SITE.github}
                   target="_blank"
                   rel="noreferrer"
                   className="grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/[0.02] text-lg text-slate-400 transition-all duration-300 hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-blue-400"
@@ -155,7 +164,7 @@ function Contact() {
 
                 <a
                   aria-label="LinkedIn"
-                  href="https://linkedin.com/in/muhammad-basith-k-13307034b"
+                  href={SITE.linkedin}
                   target="_blank"
                   rel="noreferrer"
                   className="grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/[0.02] text-lg text-slate-400 transition-all duration-300 hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-blue-400"
@@ -165,7 +174,7 @@ function Contact() {
 
                 <a
                   aria-label="HackerRank"
-                  href="https://www.hackerrank.com/mk0227"
+                  href={SITE.hackerrank}
                   target="_blank"
                   rel="noreferrer"
                   className="grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/[0.02] text-lg text-slate-400 transition-all duration-300 hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-blue-400"
@@ -175,7 +184,7 @@ function Contact() {
 
                 <a
                   aria-label="Email"
-                  href="mailto:basithkdrbk@gmail.com"
+                  href={`mailto:${SITE.email}`}
                   className="grid h-11 w-11 place-items-center rounded-full border border-white/10 bg-white/[0.02] text-lg text-slate-400 transition-all duration-300 hover:border-blue-400/40 hover:bg-blue-500/10 hover:text-blue-400"
                 >
                   <MdEmail />

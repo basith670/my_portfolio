@@ -1,10 +1,10 @@
 import { FaCode, FaServer, FaDatabase, FaBrain } from "react-icons/fa";
 
 const cards = [
-  [FaCode, "Frontend", "React.js · Next.js · JavaScript · Tailwind CSS"],
   [FaServer, "Backend", "Python · Django · DRF · REST APIs · JWT"],
+  [FaCode, "Frontend", "React.js · Next.js · JavaScript · Tailwind CSS"],
   [FaDatabase, "Data", "PostgreSQL · MySQL · SQLite"],
-  [FaBrain, "Machine Learning", "PyTorch · Computer Vision · Uncertainty Quantification"],
+  [FaBrain, "Applied ML research", "PyTorch · Computer Vision · Published at ICIET-2026"],
 ];
 
 function About() {
@@ -17,8 +17,8 @@ function About() {
             <h2 className="mt-5 text-4xl font-black tracking-[-.04em] text-white sm:text-6xl">Engineering with a bias for <span className="text-slate-500">shipping.</span></h2>
           </div>
           <div>
-            <p className="text-xl leading-9 text-slate-300 sm:text-2xl">I’m a Computer Science graduate building dependable full-stack products — from database models and authentication to API design, responsive UI, deployment and production debugging — alongside applied ML research in computer vision.</p>
-            <p className="mt-7 max-w-3xl leading-8 text-slate-500">My work spans recruitment, travel, healthcare, education and geospatial/ML systems, plus published research on uncertainty-aware satellite image segmentation presented at ICIET-2026. I care about the details recruiters eventually experience as users: clear interfaces, predictable APIs, sensible data models, and software that behaves well outside a demo environment.</p>
+            <p className="text-xl leading-9 text-slate-300 sm:text-2xl">I’m a Computer Science graduate and the founder of Zero Wait Solutions, building dependable full-stack products for real businesses — from database models and authentication to API design, responsive UI, deployment and production debugging.</p>
+            <p className="mt-7 max-w-3xl leading-8 text-slate-500">My work spans client portals, e-commerce, healthcare, education and recruitment platforms. At Gen Corpus Data Hub I shipped 15 features and 24 REST endpoints across 12 Agile sprints, and I once traced a production outage to Gunicorn worker timeouts on long-running AI calls. I care about clear interfaces, predictable APIs, sensible data models, and software that behaves well outside a demo. Alongside development I do applied computer-vision research, presented at ICIET-2026.</p>
           </div>
         </div>
         <div className="mt-16 grid gap-px overflow-hidden rounded-3xl border border-white/10 bg-white/10 sm:grid-cols-2 lg:grid-cols-4">

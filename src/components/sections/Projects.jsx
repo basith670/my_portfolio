@@ -7,7 +7,7 @@ function Projects() {
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div>
             <p className="font-mono text-xs font-bold uppercase tracking-[.25em] text-blue-400">
-              03 / Selected work
+              04 / Personal & academic projects
             </p>
             <h2 className="mt-4 text-4xl font-black tracking-tight text-white sm:text-6xl">
               Built, deployed, learned from.
